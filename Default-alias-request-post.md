@@ -1,5 +1,5 @@
 ## Maintenance
-* [ ] [The `store-requests` category in the Snapcraft Forum](https://forum.snapcraft.io/c/store-requests)
+* [x] [The `store-requests` category in the Snapcraft Forum](https://forum.snapcraft.io/t/request-default-alias-for-the-mazu-editor-snap/11095)
 
 ## Request default alias for the mazu-editor snap
 Dear @reviewers, I would like to request a default alias for the [`mazu-editor`](https://snapcraft.io/mazu-editor) snap.
